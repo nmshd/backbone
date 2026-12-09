@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: PR must be labeled
-        uses: js-soft/github-actions/validate-pr-label@e6e09246c1cc5c6e10d520b60150e2730758f6b6 # main
+        uses: js-soft/github-actions/validate-pr-label@a7da13b7ae22e1e97c0e2a7d5f58ce5aa27a3874 # main
