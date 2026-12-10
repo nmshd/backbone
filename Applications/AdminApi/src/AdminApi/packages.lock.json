@@ -4,11 +4,11 @@
     "net11.0": {
       "Autofac.Extensions.DependencyInjection": {
         "type": "Direct",
-        "requested": "[11.0.2, 11.0.2]",
-        "resolved": "11.0.2",
-        "contentHash": "i2wSkhnmhl3pUMOVfV7+bpurjIutz9yp8pilDRzUgPtUcRR+FdV7jZ/JLMPpUvoND2JMduN0prDtlNfkUVjkTw==",
+        "requested": "[11.0.3, 11.0.3]",
+        "resolved": "11.0.3",
+        "contentHash": "r9yAb1bfQwpq3ZbOyAGsFuzZjBzYPVS6kpCFZ1MJG7KeBXnHw9TWPSJexhvq2qAnBm5v+9iheuOVjTAw0ZePdA==",
         "dependencies": {
-          "Autofac": "9.3.1"
+          "Autofac": "9.3.5"
         }
       },
       "DotNetDiag.HealthChecks.NpgSql": {
@@ -167,8 +167,8 @@
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "4.1.1.1",
-        "contentHash": "paZNy+g/hXMCsEpWvmOFr14x9gVzIY2JRSzSk+nXpKcnaASxEFBMWE4CNBuI/WwGN1ygTwojRTsPRn3yXuhSYQ==",
+        "resolved": "4.1.3",
+        "contentHash": "c5x9VvkpLmEFmJlySQslWzPujYqpxqZfGlogl2B7kzqwD3BAbE+62eymYDK1wPvXSWll02FmAAlz6nj07DJvsg==",
         "dependencies": {
           "AWSSDK.Extensions.Numerics": "[4.1.0, 5.0.0)",
           "System.IO.Hashing": "11.0.0"
@@ -351,11 +351,6 @@
         "resolved": "10.0.10",
         "contentHash": "TFI6OKYE1XZz4SGuTSH70c6SBdPpFktXsoa1gCxTr3mKrhmXirnvaS0tKz+J3ZWICEAmMpEGn59nO4ICtUpQXA=="
       },
-      "Microsoft.Bcl.Cryptography": {
-        "type": "Transitive",
-        "resolved": "10.0.2",
-        "contentHash": "LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw=="
-      },
       "Microsoft.Data.SqlClient": {
         "type": "Transitive",
         "resolved": "7.1.2",
@@ -391,8 +386,8 @@
       },
       "Microsoft.EntityFrameworkCore.Analyzers": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "R7QxcmtQLP5np732En6eyzv2DjKevbrRxUUY9jPRQwuLzOSbyDowE5l0KyqdEEySvdHbrdRILg99FlaJTwcPbQ=="
+        "resolved": "11.0.1",
+        "contentHash": "JffDZoavcwcIl5y4iCO48wCiko8ZHwSITVL5R5iWHgxB0ltO5udC73zDOur7Cz7f8sWg951FUqqC1lR6PrTOyA=="
       },
       "Microsoft.EntityFrameworkCore.SqlServer.Abstractions": {
         "type": "Transitive",
@@ -992,8 +987,8 @@
           "Backbone.Tooling": "[1.0.0, )",
           "DotNetDiag.HealthChecks.NpgSql": "[10.0.16, 10.0.16]",
           "DotNetDiag.HealthChecks.SqlServer": "[10.0.16, 10.0.16]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.21.0, )",
           "OpenTelemetry.Extensions.Hosting": "[1.21.0, 1.21.0]",
           "OpenTelemetry.Instrumentation.AspNetCore": "[1.21.0, 1.21.0]",
@@ -1014,7 +1009,7 @@
           "Backbone.Common.Infrastructure": "[1.0.0, )",
           "FluentValidation": "[12.2.0, 12.2.0]",
           "MediatR": "[12.5.0, 12.5.0]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
           "Polly": "[8.9.1, 8.9.1]",
           "ReHackt.Extensions.Options.Validation": "[10.1.1, 10.1.1]"
         }
@@ -1025,7 +1020,7 @@
           "Backbone.DevelopmentKit.Identity": "[1.0.0, )",
           "Backbone.Tooling": "[1.0.0, )",
           "MediatR.Contracts": "[2.0.1, 2.0.1]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]"
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]"
         }
       },
       "Backbone.BuildingBlocks.Domain": {
@@ -1037,8 +1032,8 @@
       "Backbone.BuildingBlocks.Infrastructure": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.S3": "[4.1.2.1, 4.1.2.1]",
-          "Autofac": "[9.3.4, 9.3.4]",
+          "AWSSDK.S3": "[4.1.4.2, 4.1.4.2]",
+          "Autofac": "[9.3.5, 9.3.5]",
           "Azure.Messaging.ServiceBus": "[7.21.0, 7.21.0]",
           "Azure.Storage.Blobs": "[12.30.2, 12.30.2]",
           "Backbone.BuildingBlocks.Application.Abstractions": "[1.0.0, )",
@@ -1047,16 +1042,16 @@
           "EFCore.BulkExtensions.SqlServer": "[11.0.0, 11.0.0]",
           "Google.Cloud.PubSub.V1": "[3.40.0, 3.40.0]",
           "Google.Cloud.Storage.V1": "[5.1.0, 5.1.0]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.Abstractions": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.Proxies": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.Abstractions": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.Proxies": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, 11.0.1]",
           "Microsoft.Extensions.Azure": "[1.14.1, 1.14.1]",
-          "Microsoft.Extensions.DependencyInjection": "[11.0.0, 11.0.0]",
+          "Microsoft.Extensions.DependencyInjection": "[11.0.1, 11.0.1]",
           "Microsoft.Extensions.Diagnostics.HealthChecks.Common": "[10.11.1, 10.11.1]",
-          "Microsoft.Extensions.Identity.Core": "[11.0.0, 11.0.0]",
-          "Microsoft.Extensions.Logging": "[11.0.0, 11.0.0]",
+          "Microsoft.Extensions.Identity.Core": "[11.0.1, 11.0.1]",
+          "Microsoft.Extensions.Logging": "[11.0.1, 11.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, 11.0.0]",
           "OpenTelemetry.Api": "[1.21.0, )",
           "Polly": "[8.9.1, 8.9.1]",
@@ -1077,7 +1072,7 @@
           "Backbone.BuildingBlocks.Infrastructure": "[1.0.0, )",
           "Backbone.DevelopmentKit.Identity": "[1.0.0, )",
           "Dapper": "[2.1.100, 2.1.100]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
           "Polly": "[8.9.1, 8.9.1]"
         }
       },
@@ -1123,8 +1118,8 @@
           "Backbone.BuildingBlocks.Infrastructure": "[1.0.0, )",
           "Backbone.Modules.Announcements.Abstractions": "[1.0.0, )",
           "Backbone.Modules.Announcements.Domain": "[1.0.0, )",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, 11.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, 11.0.0]"
         }
       },
@@ -1174,8 +1169,8 @@
           "Backbone.BuildingBlocks.Infrastructure": "[1.0.0, )",
           "Backbone.Modules.Challenges.Abstractions": "[1.0.0, )",
           "Backbone.Modules.Challenges.Domain": "[1.0.0, )",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, 11.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, 11.0.0]"
         }
       },
@@ -1226,7 +1221,7 @@
           "Backbone.Modules.Devices.Contracts": "[1.0.0, )",
           "Backbone.Tooling": "[1.0.0, )",
           "CSharpFunctionalExtensions": "[3.7.0, 3.7.0]",
-          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.0, 11.0.0]"
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.1, 11.0.1]"
         }
       },
       "Backbone.Modules.Devices.Infrastructure": {
@@ -1238,14 +1233,14 @@
           "BouncyCastle.Cryptography": "[2.7.0, 2.7.0]",
           "FirebaseAdmin": "[3.7.1, 3.7.1]",
           "JWT": "[11.2.0, 11.2.0]",
-          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.0, 11.0.0]",
-          "Microsoft.Extensions.DependencyInjection": "[11.0.0, 11.0.0]",
-          "Microsoft.Extensions.Identity.Core": "[11.0.0, 11.0.0]",
-          "Microsoft.Extensions.Identity.Stores": "[11.0.0, 11.0.0]",
-          "Microsoft.Extensions.Logging": "[11.0.0, 11.0.0]",
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, 11.0.1]",
+          "Microsoft.Extensions.DependencyInjection": "[11.0.1, 11.0.1]",
+          "Microsoft.Extensions.Identity.Core": "[11.0.1, 11.0.1]",
+          "Microsoft.Extensions.Identity.Stores": "[11.0.1, 11.0.1]",
+          "Microsoft.Extensions.Logging": "[11.0.1, 11.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, 11.0.0]",
           "OpenIddict.AspNetCore": "[7.10.1, 7.10.1]",
           "OpenIddict.EntityFrameworkCore": "[7.10.1, 7.10.1]",
@@ -1328,9 +1323,9 @@
           "Backbone.BuildingBlocks.Infrastructure": "[1.0.0, )",
           "Backbone.Modules.Quotas.Abstractions": "[1.0.0, )",
           "Backbone.Modules.Quotas.Domain": "[1.0.0, )",
-          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.0, 11.0.0]",
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, 11.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, 11.0.0]"
         }
       },
@@ -1405,8 +1400,8 @@
           "Backbone.BuildingBlocks.Infrastructure": "[1.0.0, )",
           "Backbone.Modules.Tokens.Abstractions": "[1.0.0, )",
           "Backbone.Modules.Tokens.Domain": "[1.0.0, )",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 11.0.0]",
-          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.0, 11.0.0]",
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
+          "Microsoft.EntityFrameworkCore.SqlServer": "[11.0.1, 11.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[11.0.0, 11.0.0]",
           "Polly": "[8.9.1, 8.9.1]"
         }
@@ -1463,17 +1458,17 @@
       },
       "Autofac": {
         "type": "CentralTransitive",
-        "requested": "[9.3.4, 9.3.4]",
-        "resolved": "9.3.4",
-        "contentHash": "sKldkrIDjhic/BtE6KBl50VjwnuVVOXMnJgh9CsG5uHa8IsGR1BkvjyF6UifPfXPfnkauPqJrAF0QF+JhhRTsw=="
+        "requested": "[9.3.5, 9.3.5]",
+        "resolved": "9.3.5",
+        "contentHash": "4CyvRSCZPlaA+82m4fJfow3VI1EknbiYT2IWj6QC9wypWBo7n4SPFFxOrNWVbI8JUzFfy/S0K1FjA/5yuGawXw=="
       },
       "AWSSDK.S3": {
         "type": "CentralTransitive",
-        "requested": "[4.1.2.1, 4.1.2.1]",
-        "resolved": "4.1.2.1",
-        "contentHash": "5NYXkjBc8uQz5RFtpubw6NcjFahIiVTIq4rucZv6y8q9QSaO33PWsJHnkxrtmXRCXft0Fke1gnv6gvMP5wR1nw==",
+        "requested": "[4.1.4.2, 4.1.4.2]",
+        "resolved": "4.1.4.2",
+        "contentHash": "9HbRs+bC9H0VHAdBMLzu9p7NZrpkvOJt2dlrEEmkgj1ecjGXxaCglihLPG2lgbC8RuJ/5qOn62kdNOadt0Bf1g==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.1.1, 5.0.0)"
+          "AWSSDK.Core": "[4.1.3, 5.0.0)"
         }
       },
       "Azure.Messaging.ServiceBus": {
@@ -1621,56 +1616,62 @@
       },
       "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "bLVVop5J69qATJZVQZ+yxdHCEGpYD2xdwRB80zxhwu5YGZ72Axf4YfV2BMIFQo2Ta/sL/kebm3gZ2QyBkswMPQ==",
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "8gK23WIyYWa7EHuLWjvNuSort3YJle2nppR/JIPh4k7kcwmehl+caQhlD1EJKObr7JWMQ6/2GG4IgYBsIZhF/g==",
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.Relational": "11.0.0"
+          "Microsoft.EntityFrameworkCore.Relational": "11.0.1"
         }
+      },
+      "Microsoft.Bcl.Cryptography": {
+        "type": "CentralTransitive",
+        "requested": "[10.0.16, 10.0.16]",
+        "resolved": "10.0.16",
+        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
       },
       "Microsoft.EntityFrameworkCore": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "1zGKYhZMHG9gIfC89cC2QKM6DpNotDglm+UzYEV9dAWyLwJI8kLx+yfjAQVpC83iUzvr9y+1HJ0HZ8cOaosBXA==",
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "3FDEdLxNPSaBhGwiguzDcqCfoB6McyT0pvgdM6o3MwcAV37qKG7Gyy9VXL19m99R172AkdZG6Nm5xnO7/9jdeg==",
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.Abstractions": "[11.0.0, 12.0.0-a)",
-          "Microsoft.EntityFrameworkCore.Analyzers": "[11.0.0, 12.0.0-a)"
+          "Microsoft.EntityFrameworkCore.Abstractions": "[11.0.1, 12.0.0-a)",
+          "Microsoft.EntityFrameworkCore.Analyzers": "[11.0.1, 12.0.0-a)"
         }
       },
       "Microsoft.EntityFrameworkCore.Abstractions": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "iL0D3Dohk6bNYIHSM3VhvDXrJ+WXs7yMBVv+4L1ozxbsDmohG0T3ogd0mLgWBofu49BHGOgfFKgSGLsOirsjoQ=="
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "hSl+sv4V7je8/s58+VWRrvGb2wN0zGiai0RDbJ1D4GD08kozuU84PvoT/brpumUHwY+JkBFC5EceXhFCKaqnqw=="
       },
       "Microsoft.EntityFrameworkCore.Proxies": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "/jGjFDC2TlEdfZWfro33UaxORvn0ngPAn3DFLFMQbUu5380K7QmchNKw1tNtK1NnKqHmabcrDpno8HPCNdh/zg==",
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "X7eS/ft2Ds3Wlizo4sJzl/0r3chCSKiBbBu/bpWDNRJ/TCLZX2V7oZl+tGYHcUj+SU6UX7N32s5m9xojwEkiPg==",
         "dependencies": {
           "Castle.Core": "5.2.1",
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 12.0.0-a)"
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 12.0.0-a)"
         }
       },
       "Microsoft.EntityFrameworkCore.Relational": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "yGS+J269mYUl8V17rHWaeFDySoUnGdiugIzszlNZr0F2+JirFatQyw2s2He92wyYIuy/Y3Yv3QLdq/HdTSj7cA==",
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "C8UJpziGSgsmIhHGO1LcxTTgB8vhangZhvTwD3oA083qNuBOtaSTexnvGsnjZlpgpmcF+ziSuaRQlUBNiW6tlw==",
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 12.0.0-a)"
+          "Microsoft.EntityFrameworkCore": "[11.0.1, 12.0.0-a)"
         }
       },
       "Microsoft.EntityFrameworkCore.SqlServer": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "jLzDl9VbMRPQGKddrNWCL7xS7S4xjvIwgwI1jQ+qbiDWiKiXXvn4Isj8L1CoiwoNZlKLuxeORj5HfPzn6UJJNw==",
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "3CFagGvhHpiNZT7MvxGvYitQ4kN6lKHbcFt4Qdwj5iJL+B6b08vqo5ejChNeDmwy5vxFn9NF9VRd5bfdG5+syA==",
         "dependencies": {
-          "Microsoft.Data.SqlClient": "7.1.1",
-          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 12.0.0-a)"
+          "Microsoft.Data.SqlClient": "7.1.2",
+          "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 12.0.0-a)"
         }
       },
       "Microsoft.Extensions.Azure": {
@@ -1684,9 +1685,9 @@
       },
       "Microsoft.Extensions.DependencyInjection": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA=="
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ=="
       },
       "Microsoft.Extensions.Diagnostics.HealthChecks.Common": {
         "type": "CentralTransitive",
@@ -1699,21 +1700,21 @@
       },
       "Microsoft.Extensions.Identity.Core": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "Wh5qQT6fIoDt6FAsbyChZIRqLi/302zBYDx13hCxriV+VXO4L1WO7c7R/3IYiIQRQDKf2RqFrRL4qC41gc8PBg=="
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "MnceylT1hkvKmeR9h+AUY6/uiYYEUvDBMeOcIsQjPLLeYYkektNdvsCWxKNBtYvJhPr+s1+8MnALyzPwXRQ3pA=="
       },
       "Microsoft.Extensions.Identity.Stores": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "p+L2+UHviMPFQ1c0rssJw3SF71K3E95bvoEplDkm4tNVuesYlH4DCNeJfo5LMoFDaEcE34QIGWI/wDv2cLNyRQ=="
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "yve31BRKKIPjyOngxaLOsGo/ZeuAAebOptVK1zmFDYc82R51Hef+HEDkraCwXkaGP8njnMV44GuyLTivVDHn3w=="
       },
       "Microsoft.Extensions.Logging": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, 11.0.0]",
-        "resolved": "11.0.0",
-        "contentHash": "zsse8MOgo0bj2KAEsSkg9WtNAfZbHbTlGeqfhy5PGozomM3zQM0XzumSQzQ0451IWNSJWLqYaSIQEpCi2j1sCA=="
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "nhyQtnOfPUumnAzPRRHLUFh9IbKMdjpFnJNVxwTA3k8Z8jgMMb7eUGPNyQgwDwMop+UQUPyuo1D7au4hZYqrPQ=="
       },
       "Npgsql.EntityFrameworkCore.PostgreSQL": {
         "type": "CentralTransitive",
@@ -1856,11 +1857,11 @@
       },
       "Serilog.Sinks.Console": {
         "type": "CentralTransitive",
-        "requested": "[6.1.1, 6.1.1]",
-        "resolved": "6.1.1",
-        "contentHash": "8jbqgjUyZlfCuSTaJk6lOca465OndqOz3KZP6Cryt/IqZYybyBu7GP0fE/AXBzrrQB3EBmQntBFAvMVz1COvAA==",
+        "requested": "[6.1.2, 6.1.2]",
+        "resolved": "6.1.2",
+        "contentHash": "+TfoBGhzjA8nfC2zvhOC44RuHPHjqNzSQcmlamH0G12T5gu0uRjg3xqwbD4BbYwMkXisK89IVowBnj4R++klwQ==",
         "dependencies": {
-          "Serilog": "4.0.0"
+          "Serilog": "4.4.2"
         }
       },
       "SimpleBase": {

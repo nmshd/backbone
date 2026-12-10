@@ -2,10 +2,10 @@
 using Amazon.S3;
 using Amazon.S3.Model;
 using Amazon.S3.Transfer;
-using Backbone.BuildingBlocks.Application.Abstractions.Exceptions;
 using Backbone.BuildingBlocks.Application.Abstractions.Infrastructure.Persistence.BlobStorage;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
+using NotFoundException = Backbone.BuildingBlocks.Application.Abstractions.Exceptions.NotFoundException;
 
 namespace Backbone.BuildingBlocks.Infrastructure.Persistence.BlobStorage.S3;
 
