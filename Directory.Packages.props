@@ -8,7 +8,7 @@
   <ItemGroup>
     <PackageVersion Include="Asp.Versioning.Mvc" Version="[10.2.1]" />
     <PackageVersion Include="Asp.Versioning.Mvc.ApiExplorer" Version="[10.2.1]" />
-    <PackageVersion Include="DotNetDiag.HealthChecks.NpgSql" Version="[10.0.16]" />
+    <PackageVersion Include="DotNetDiag.HealthChecks.NpgSql" Version="[11.0.1]" />
     <PackageVersion Include="DotNetDiag.HealthChecks.SqlServer" Version="[10.0.16]" />
     <PackageVersion Include="Autofac" Version="[9.3.5]" />
     <PackageVersion Include="Autofac.Extensions.DependencyInjection" Version="[11.0.3]" />

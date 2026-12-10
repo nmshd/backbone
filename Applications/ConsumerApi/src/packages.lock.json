@@ -944,7 +944,7 @@
           "Backbone.Modules.Devices.Domain": "[1.0.0, )",
           "Backbone.Modules.Devices.Infrastructure": "[1.0.0, )",
           "Backbone.Tooling": "[1.0.0, )",
-          "DotNetDiag.HealthChecks.NpgSql": "[10.0.16, 10.0.16]",
+          "DotNetDiag.HealthChecks.NpgSql": "[11.0.1, 11.0.1]",
           "DotNetDiag.HealthChecks.SqlServer": "[10.0.16, 10.0.16]",
           "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
@@ -1733,11 +1733,11 @@
       },
       "DotNetDiag.HealthChecks.NpgSql": {
         "type": "CentralTransitive",
-        "requested": "[10.0.16, 10.0.16]",
-        "resolved": "10.0.16",
-        "contentHash": "l7Bv5iKmhDNdXoU2SuMOLlGpaAG/cxbVrI8z3evXJ2R3o6oN9QHhGaQPtD5huNYr3axqqXbFu1iu8rjjXMClUA==",
+        "requested": "[11.0.1, 11.0.1]",
+        "resolved": "11.0.1",
+        "contentHash": "ZPO671snh7WKew0vdOveXLkWLb92LYU8j75nJIQMMiaEEGHSz6G9HmMGwEsP9T8U+ynllS5ZeYBpcGlOPHrwGg==",
         "dependencies": {
-          "Npgsql": "10.0.3"
+          "Npgsql": "11.0.0"
         }
       },
       "EFCore.BulkExtensions.Core": {
