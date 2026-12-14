@@ -1,7 +1,7 @@
-﻿FROM dhi.io/aspnetcore:11.0.0-debian13@sha256:509b3633f481b003a03bd0812c4057b9f646c4d8810e9439e6ddb44941aa5104 AS base
+﻿FROM dhi.io/aspnetcore:11.0.1-debian13@sha256:aa2024de29fc44cfcb28cc05955fc67dc9abaf1340b2b5e8749b54aed1feb88d AS base
 WORKDIR /app
 
-FROM dhi.io/dotnet:11.0.100-sdk@sha256:11fefab079fcdb2e62395c2c74a5984bd9ba31ef76edbf2b30a97beb810f6f55 AS build
+FROM dhi.io/dotnet:11.0.101-sdk@sha256:ce61e935d29240d09daf379b1cff8184153e79fd5e6d6213f8f19fd73a519365 AS build
 WORKDIR /src
 
 COPY ["Directory.Build.props", "."]
