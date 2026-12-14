@@ -1,4 +1,4 @@
-FROM dhi.io/dotnet:11.0.100-sdk@sha256:11fefab079fcdb2e62395c2c74a5984bd9ba31ef76edbf2b30a97beb810f6f55 AS build-env
+FROM dhi.io/dotnet:11.0.101-sdk@sha256:ce61e935d29240d09daf379b1cff8184153e79fd5e6d6213f8f19fd73a519365 AS build-env
 
 ARG VERSION
 
@@ -11,7 +11,7 @@ RUN dotnet restore /p:ContinuousIntegrationBuild=true "Applications/HealthCheck/
 RUN dotnet publish /p:ContinuousIntegrationBuild=true --configuration Release --output /app/publish --no-restore "Applications/SseServer/src/SseServer/SseServer.csproj"
 RUN dotnet publish /p:ContinuousIntegrationBuild=true --configuration Release --output /app/publish/health --no-restore "Applications/HealthCheck/src/HealthCheck.csproj"
 
-FROM dhi.io/aspnetcore:11.0.0-debian13@sha256:509b3633f481b003a03bd0812c4057b9f646c4d8810e9439e6ddb44941aa5104
+FROM dhi.io/aspnetcore:11.0.1-debian13@sha256:aa2024de29fc44cfcb28cc05955fc67dc9abaf1340b2b5e8749b54aed1feb88d
 
 LABEL org.opencontainers.image.source="https://github.com/nmshd/backbone"
 HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 CMD [ "dotnet", "/app/health/Backbone.HealthCheck.dll", "--", "http://localhost:8080/health" ]
