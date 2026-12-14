@@ -1,4 +1,4 @@
-FROM dhi.io/aspnetcore:11.0.0-debian13@sha256:73c966d7bb7fb56eefa5558fc00844030a8a7525a882e153be5da0468b2cea80 AS base
+FROM dhi.io/aspnetcore:11.0.0-debian13@sha256:509b3633f481b003a03bd0812c4057b9f646c4d8810e9439e6ddb44941aa5104 AS base
 WORKDIR /app
 
 FROM dhi.io/dotnet:11.0.100-sdk@sha256:11fefab079fcdb2e62395c2c74a5984bd9ba31ef76edbf2b30a97beb810f6f55 AS build

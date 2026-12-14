@@ -87,7 +87,7 @@ RUN dotnet build /p:ContinuousIntegrationBuild=true "EventHandlerService.csproj"
 
 RUN dotnet publish /p:ContinuousIntegrationBuild=true -c Release -o /app/publish --no-restore "EventHandlerService.csproj"
 
-FROM dhi.io/aspnetcore:11.0.0-debian13@sha256:73c966d7bb7fb56eefa5558fc00844030a8a7525a882e153be5da0468b2cea80
+FROM dhi.io/aspnetcore:11.0.0-debian13@sha256:509b3633f481b003a03bd0812c4057b9f646c4d8810e9439e6ddb44941aa5104
 
 LABEL org.opencontainers.image.source="https://github.com/nmshd/backbone"
 
