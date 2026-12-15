@@ -211,9 +211,9 @@
       },
       "OpenTelemetry.Api": {
         "type": "Direct",
-        "requested": "[1.21.0, )",
-        "resolved": "1.21.0",
-        "contentHash": "KptD6ThegQORUzwot75zW2AUH6IDyKXH1R2yhovJPYfrzqSgHQidMfVfKLjaYEnJa5ySQgQm0RjuM6X+TCJ9yw=="
+        "requested": "[1.22.0, )",
+        "resolved": "1.22.0",
+        "contentHash": "jwdJu1EkhXpWXtWGrCXR+/pfp0LgmDnuozKYBrf4qzq89ZMTcCLArMRV0AaNipOv418bSJPIxZlN7fNYNSMQVw=="
       },
       "Polly": {
         "type": "Direct",
