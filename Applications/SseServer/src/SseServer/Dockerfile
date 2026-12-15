@@ -1,4 +1,4 @@
-FROM dhi.io/dotnet:11.0.101-sdk@sha256:ce61e935d29240d09daf379b1cff8184153e79fd5e6d6213f8f19fd73a519365 AS build-env
+FROM dhi.io/dotnet:11.0.101-sdk@sha256:bdb399e15315fbff7201997e71d1c099a5e12bf8aa0867453b12d6d27c6f89ed AS build-env
 
 ARG VERSION
 
