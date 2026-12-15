@@ -79,7 +79,7 @@ RUN dotnet publish /p:ContinuousIntegrationBuild=true /p:UseAppHost=false --no-r
 RUN dotnet publish /p:ContinuousIntegrationBuild=true --configuration Release --output /app/publish/health --no-restore "Applications/HealthCheck/src/HealthCheck.csproj"
 
 #### Build Flutter Admin UI ####
-FROM plugfox/flutter:3.50.2-web@sha256:7ebfae7e88fc4308d1e5f00221e67d588d8e1c9828302587e0f4576c666e99cc AS flutter-build-env
+FROM plugfox/flutter:3.50.3-web@sha256:12f42df2c87d8ed0b95e79f8790b1013319f9e530964f63a15209821a5ae14b5 AS flutter-build-env
 
 COPY Applications/AdminUi /src
 WORKDIR /src
