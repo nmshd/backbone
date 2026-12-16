@@ -263,7 +263,7 @@ services:
 
   rabbitmq:
     hostname: rabbitmq
-    image: rabbitmq:4.4.2-management-alpine@sha256:2e46d2e409a5583d74a53bb8907544279d1a1330edc6352461c15100b903d3e8
+    image: rabbitmq:4.4.2-management-alpine@sha256:53c360f1f7622315f4c38615bc3b6f52a4cbfe331f248049083e5a80a73be38a
     ports:
       - "5672:5672"
       - "15672:15672" # mgmt plugin, "guest/guest"
