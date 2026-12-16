@@ -271,7 +271,7 @@ services:
       - rabbitmq-volume:/var/lib/rabbitmq # default data dir
 
   seq:
-    image: datalust/seq:2026.2@sha256:a3fd7be209010dc29f8af916f0cd4052eaf393e60cf264e70b6178e8b0cbebf4
+    image: datalust/seq:2026.2@sha256:5203348922f57af4b7e69a32b72dc6b3e154a3d6865eff81439abaab3bbe1a62
     ports:
       - "8085:80"
       - "5341:5341"
