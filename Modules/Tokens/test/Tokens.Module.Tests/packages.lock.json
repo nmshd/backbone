@@ -1233,7 +1233,7 @@
           "Backbone.Modules.Devices.Infrastructure": "[1.0.0, )",
           "Backbone.Tooling": "[1.0.0, )",
           "DotNetDiag.HealthChecks.NpgSql": "[11.0.6, 11.0.6]",
-          "DotNetDiag.HealthChecks.SqlServer": "[10.0.16, 10.0.16]",
+          "DotNetDiag.HealthChecks.SqlServer": "[11.0.6, 11.0.6]",
           "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.22.0, )",
@@ -1542,12 +1542,12 @@
       },
       "DotNetDiag.HealthChecks.SqlServer": {
         "type": "CentralTransitive",
-        "requested": "[10.0.16, 10.0.16]",
-        "resolved": "10.0.16",
-        "contentHash": "XdDBXOVV7l6BTntai96jc9lxQUI80/DhFrMmXg0UDPBMxTi8f1EEQvblUz5sa1Tzqizqdbtm/jKqgnK4EKOmAg==",
+        "requested": "[11.0.6, 11.0.6]",
+        "resolved": "11.0.6",
+        "contentHash": "mx32AicvnezBTdpbiVyhaHt/xhKGyyWeeNwF+3UqoR3oJFIzx0aOANj/aD1c12iHjTMMupUfYWgzuEtsNL+8Gw==",
         "dependencies": {
-          "Microsoft.Data.SqlClient": "7.0.2",
-          "Microsoft.Extensions.Diagnostics.HealthChecks": "10.0.12"
+          "Microsoft.Data.SqlClient": "7.1.2",
+          "Microsoft.Extensions.Diagnostics.HealthChecks": "11.0.1"
         }
       },
       "EFCore.BulkExtensions.Core": {
