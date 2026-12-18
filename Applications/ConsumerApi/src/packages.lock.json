@@ -40,17 +40,17 @@
       },
       "MyCSharp.HttpUserAgentParser": {
         "type": "Direct",
-        "requested": "[3.1.6, 3.1.6]",
-        "resolved": "3.1.6",
-        "contentHash": "PmGxCD5U5zSEVKzxvzdsCTLppBDFH/ExsK7Sqeom5CwBvjEFDit3AamiQvAOnkaVSQQWBQ9hba8gHfXNyxWmXQ=="
+        "requested": "[4.0.1, 4.0.1]",
+        "resolved": "4.0.1",
+        "contentHash": "CSgD5A/BtWjII4+2T72XK33cdgFPIT99hW73mLz3EEkv5yt/Z+GMnLRYQCmxZhpYBe0HV8hlnHxrYQcK1BkhIA=="
       },
       "MyCSharp.HttpUserAgentParser.AspNetCore": {
         "type": "Direct",
-        "requested": "[3.1.6, 3.1.6]",
-        "resolved": "3.1.6",
-        "contentHash": "NED5p3ePIBOzqDxvuBBeiiglbjkzx5o6jKN0Zfs4zhQnMEPgFJxFvErcnGYtMu2WyQ7Qxa6OMXopmxJ6O+u+ow==",
+        "requested": "[4.0.1, 4.0.1]",
+        "resolved": "4.0.1",
+        "contentHash": "2dOpLe3Z5BQfhonyheVwO3EQ5WBq49P1YyrcVvsX/Xg4xlSaJJNvueu1GVt7ByR3HDG+9H2CzTRHMRwYxKIrKg==",
         "dependencies": {
-          "MyCSharp.HttpUserAgentParser": "3.1.6"
+          "MyCSharp.HttpUserAgentParser": "4.0.1"
         }
       },
       "NetEscapades.AspNetCore.SecurityHeaders": {
