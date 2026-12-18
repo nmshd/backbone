@@ -73,6 +73,14 @@
             "groupSlug": "dotnet"
         },
         {
+            "description": "Update all NuGet packages from the Serilog monorepo together.",
+            "matchDatasources": ["nuget"],
+            "matchSourceUrls": ["https://github.com/serilog/serilog"],
+            "groupName": "Serilog monorepo",
+            "groupSlug": "serilog-monorepo",
+            "separateMajorMinor": false
+        },
+        {
             "description": "Update all EFCore.BulkExtensions packages together.",
             "matchDatasources": ["nuget"],
             "matchPackageNames": ["EFCore.BulkExtensions", "EFCore.BulkExtensions.*"],
