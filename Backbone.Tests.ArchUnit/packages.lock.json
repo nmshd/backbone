@@ -1535,7 +1535,7 @@
           "DotNetDiag.HealthChecks.SqlServer": "[11.0.6, 11.0.6]",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "[11.0.1, 11.0.1]",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
-          "MyCSharp.HttpUserAgentParser": "[3.1.6, 3.1.6]",
+          "MyCSharp.HttpUserAgentParser": "[4.0.1, 4.0.1]",
           "MyCSharp.HttpUserAgentParser.AspNetCore": "[3.1.6, 3.1.6]",
           "NetEscapades.AspNetCore.SecurityHeaders": "[1.3.1, 1.3.1]",
           "ReHackt.Extensions.Options.Validation": "[10.1.1, 10.1.1]",
@@ -2918,9 +2918,9 @@
       },
       "MyCSharp.HttpUserAgentParser": {
         "type": "CentralTransitive",
-        "requested": "[3.1.6, 3.1.6]",
-        "resolved": "3.1.6",
-        "contentHash": "PmGxCD5U5zSEVKzxvzdsCTLppBDFH/ExsK7Sqeom5CwBvjEFDit3AamiQvAOnkaVSQQWBQ9hba8gHfXNyxWmXQ=="
+        "requested": "[4.0.1, 4.0.1]",
+        "resolved": "4.0.1",
+        "contentHash": "CSgD5A/BtWjII4+2T72XK33cdgFPIT99hW73mLz3EEkv5yt/Z+GMnLRYQCmxZhpYBe0HV8hlnHxrYQcK1BkhIA=="
       },
       "MyCSharp.HttpUserAgentParser.AspNetCore": {
         "type": "CentralTransitive",
