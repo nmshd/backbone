@@ -64,9 +64,9 @@
       },
       "Serilog.Enrichers.ClientInfo": {
         "type": "Direct",
-        "requested": "[2.9.0, 2.9.0]",
-        "resolved": "2.9.0",
-        "contentHash": "JsmW94VJJTG+Md/sKtw+Tbt7OSWx5TNs5NmnymD01mVU8FfPNMD8JBAZr2D1zKmnjSyfsQ8/RWn751XYBy+4Fw==",
+        "requested": "[3.0.0, 3.0.0]",
+        "resolved": "3.0.0",
+        "contentHash": "n98U5bKusncZIwWnBne7nMcw2uqzPo/T5dJ3i2sssEEm2vW22FamKvziWoRNYkJx/joDFSncmGrWerzyGof+fg==",
         "dependencies": {
           "Serilog": "4.3.0"
         }
