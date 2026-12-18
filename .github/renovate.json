@@ -86,6 +86,13 @@
             "matchPackageNames": ["EFCore.BulkExtensions", "EFCore.BulkExtensions.*"],
             "groupName": "EFCore.BulkExtensions",
             "groupSlug": "efcore-bulkextensions"
+        },
+        {
+            "description": "Update all MyCSharp.HttpUserAgentParser packages together.",
+            "matchDatasources": ["nuget"],
+            "matchPackageNames": ["MyCSharp.HttpUserAgentParser", "MyCSharp.HttpUserAgentParser.*"],
+            "groupName": "MyCSharp.HttpUserAgentParser",
+            "groupSlug": "mycsharp-httpuseragentparser"
         }
     ]
 }
