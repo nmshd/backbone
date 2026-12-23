@@ -20,9 +20,9 @@
       },
       "JWT": {
         "type": "Direct",
-        "requested": "[12.1.0, 12.1.0]",
-        "resolved": "12.1.0",
-        "contentHash": "QYKXPwqEZoDNMYywGkdpCDmQmtDMTkPjtYF7DxaBg0hx8w5XHQhtkc27O4AJ7M4c6icWBckV/9ZnBWEHf0X4Mg==",
+        "requested": "[12.2.0, 12.2.0]",
+        "resolved": "12.2.0",
+        "contentHash": "nK7dRzM22ZjnhGoV5lF1MgP6fnMl9kv+SHdlpTOV/AtqmCp611JMiPJIGwiGBK1GqXQVEe1JkEphO1BI8G5naQ==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4"
         }
