@@ -1138,7 +1138,7 @@
           "Backbone.Modules.Devices.Domain": "[1.0.0, )",
           "BouncyCastle.Cryptography": "[2.7.0, 2.7.0]",
           "FirebaseAdmin": "[3.7.1, 3.7.1]",
-          "JWT": "[12.2.0, 12.2.0]",
+          "JWT": "[13.0.0, 13.0.0]",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "[11.0.1, 11.0.1]",
           "Microsoft.EntityFrameworkCore": "[11.0.1, 11.0.1]",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.1, 11.0.1]",
@@ -1392,9 +1392,9 @@
       },
       "JWT": {
         "type": "CentralTransitive",
-        "requested": "[12.2.0, 12.2.0]",
-        "resolved": "12.2.0",
-        "contentHash": "nK7dRzM22ZjnhGoV5lF1MgP6fnMl9kv+SHdlpTOV/AtqmCp611JMiPJIGwiGBK1GqXQVEe1JkEphO1BI8G5naQ==",
+        "requested": "[13.0.0, 13.0.0]",
+        "resolved": "13.0.0",
+        "contentHash": "qdzCdWDFodwpQ1bOac73gXjJilWQp7tlgPr/kDcjtUOYXeCffx1b6+0/4ZLNFb89z32aR99vsBorJXrJ4siHGw==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4"
         }
