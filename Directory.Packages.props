@@ -12,7 +12,7 @@
     <PackageVersion Include="DotNetDiag.HealthChecks.SqlServer" Version="[11.0.6]" />
     <PackageVersion Include="Autofac" Version="[9.3.5]" />
     <PackageVersion Include="Autofac.Extensions.DependencyInjection" Version="[11.0.3]" />
-    <PackageVersion Include="AWSSDK.S3" Version="[4.1.100]" />
+    <PackageVersion Include="AWSSDK.S3" Version="[4.1.100.2]" />
     <PackageVersion Include="Azure.Messaging.ServiceBus" Version="[7.21.0]" />
     <PackageVersion Include="Azure.Storage.Blobs" Version="[12.30.2]" />
     <PackageVersion Include="BouncyCastle.Cryptography" Version="[2.7.0]" />
@@ -35,7 +35,7 @@
     <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="[11.0.1]" />
     <PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="[11.0.1]" />
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="[11.0.1]" />
-    <PackageVersion Include="Microsoft.AspNetCore.OData" Version="[9.7.0]" />
+    <PackageVersion Include="Microsoft.AspNetCore.OData" Version="[9.7.1]" />
     <!-- Pin the transitive dependency from Microsoft.AspNetCore.Http to fix GHSA-6527-9fp8-r4x6. -->
     <PackageVersion Include="Microsoft.AspNetCore.WebUtilities" Version="[11.0.1]" />
     <!-- Pin the transitive dependency from Microsoft.IdentityModel.Tokens and Microsoft.Data.SqlClient to fix GHSA-jhxf-6qff-p2jg. -->
