@@ -1,4 +1,4 @@
-FROM dhi.io/dotnet:11.0.101-sdk@sha256:cb7c37ec8df2b72c58d5337deff327ad1bf9c9ceb1d78017579e4be3ea14ea10 AS build-env
+FROM dhi.io/dotnet:11.0.101-sdk@sha256:4b5cab056eb787151694313f620e938e035e7329994b96516b896341f10174ec AS build-env
 
 ARG VERSION
 
@@ -89,7 +89,7 @@ WORKDIR /src/apps/admin_ui
 RUN flutter build web --output /build
 
 #### Final #####
-FROM dhi.io/aspnetcore:11.0.1-debian13@sha256:e00444fe63898d90dfa6ac9263b9c272ac29b4656396cca9d2994095abd10c43
+FROM dhi.io/aspnetcore:11.0.1-debian13@sha256:df327d5fb4397387c77224f5e161e1f327e92a216fdc3d7124976dad5ab6fade
 
 LABEL org.opencontainers.image.source="https://github.com/nmshd/backbone"
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 CMD [ "dotnet", "/app/health/Backbone.HealthCheck.dll", "--", "http://localhost:8080/health" ]
