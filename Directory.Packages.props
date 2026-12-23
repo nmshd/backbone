@@ -29,7 +29,7 @@
     <PackageVersion Include="GitHubActionsTestLogger" Version="[3.0.6]" />
     <PackageVersion Include="Google.Cloud.PubSub.V1" Version="[3.40.0]" />
     <PackageVersion Include="Google.Cloud.Storage.V1" Version="[5.1.0]" />
-    <PackageVersion Include="JWT" Version="[12.1.0]" />
+    <PackageVersion Include="JWT" Version="[12.2.0]" />
     <PackageVersion Include="MediatR" Version="[12.5.0]" />
     <PackageVersion Include="MediatR.Contracts" Version="[2.0.1]" />
     <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="[11.0.1]" />
@@ -71,10 +71,10 @@
     <PackageVersion Include="OpenTelemetry.Api" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="[1.22.0]" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="[1.21.0]" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="[1.22.0]" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.EntityFrameworkCore" Version="1.18.0-beta.1" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="[1.21.0]" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="[1.21.0]" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="[1.22.0]" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="[1.22.0]" />
     <PackageVersion Include="Polly" Version="[8.9.1]" />
     <PackageVersion Include="RabbitMQ.Client" Version="[7.3.1]" />
     <PackageVersion Include="ReHackt.Extensions.Options.Validation" Version="[10.1.1]" />
