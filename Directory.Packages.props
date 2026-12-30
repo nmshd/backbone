@@ -11,7 +11,7 @@
     <PackageVersion Include="DotNetDiag.HealthChecks.NpgSql" Version="[11.0.6]" />
     <PackageVersion Include="DotNetDiag.HealthChecks.SqlServer" Version="[11.0.6]" />
     <PackageVersion Include="Autofac" Version="[9.3.5]" />
-    <PackageVersion Include="Autofac.Extensions.DependencyInjection" Version="[11.0.3]" />
+    <PackageVersion Include="Autofac.Extensions.DependencyInjection" Version="[12.0.0]" />
     <PackageVersion Include="AWSSDK.S3" Version="[4.1.100.3]" />
     <PackageVersion Include="Azure.Messaging.ServiceBus" Version="[7.21.0]" />
     <PackageVersion Include="Azure.Storage.Blobs" Version="[12.30.2]" />
