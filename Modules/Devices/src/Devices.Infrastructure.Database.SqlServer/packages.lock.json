@@ -924,7 +924,7 @@
         "type": "Project",
         "dependencies": {
           "AWSSDK.S3": "[4.1.100.3, 4.1.100.3]",
-          "Autofac": "[9.3.5, 9.3.5]",
+          "Autofac": "[10.1.0, 10.1.0]",
           "Azure.Messaging.ServiceBus": "[7.21.0, 7.21.0]",
           "Azure.Storage.Blobs": "[12.30.2, 12.30.2]",
           "Backbone.BuildingBlocks.Application.Abstractions": "[1.0.0, )",
@@ -1019,9 +1019,9 @@
       },
       "Autofac": {
         "type": "CentralTransitive",
-        "requested": "[9.3.5, 9.3.5]",
-        "resolved": "9.3.5",
-        "contentHash": "4CyvRSCZPlaA+82m4fJfow3VI1EknbiYT2IWj6QC9wypWBo7n4SPFFxOrNWVbI8JUzFfy/S0K1FjA/5yuGawXw=="
+        "requested": "[10.1.0, 10.1.0]",
+        "resolved": "10.1.0",
+        "contentHash": "jho+dQJuYWIzhbLdVptuOWVjJoqcQaSKPPNgUAGGm0u0xlI6sXaFGwuuLNn8+q4581FFu4TkONkj3WxhFW/WTw=="
       },
       "AWSSDK.S3": {
         "type": "CentralTransitive",
